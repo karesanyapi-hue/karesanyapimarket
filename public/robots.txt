@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+
+# Admin sayfalarını engelle
+Disallow: /admin
+Disallow: /admin/
+
+# Sepet ve ödeme sayfalarını engelle
+Disallow: /sepet
+Disallow: /odeme
+
+# Sitemap
+Sitemap: https://karesanyapimarket.com/sitemap.xml
